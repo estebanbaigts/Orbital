@@ -25,7 +25,7 @@ export function Materials() {
     <Section id="materials" ref={ref} label="Materials">
       <DragSurface className="mat">
         <div className="mat__head" data-step="0">
-          <p className="mono reveal">04 — Materials</p>
+          <p className="mono reveal">04 · Materials</p>
           <h2 className="display reveal">Three finishes.<br />One obsession.</h2>
         </div>
         <div className="mat__info" data-step="0" aria-live="polite">

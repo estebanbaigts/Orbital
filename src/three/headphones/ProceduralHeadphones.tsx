@@ -5,7 +5,7 @@ import { useMaterials } from './context'
 import type { Materials } from './materials'
 
 /**
- * ORBITAL One — procedural model.
+ * ORBITAL One: procedural model.
  *
  * Hierarchy
  *   ProceduralHeadphones

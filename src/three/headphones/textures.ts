@@ -1,6 +1,6 @@
 import * as THREE from 'three'
 
-/** Procedural textures — zero network cost, generated once at startup. */
+/** Procedural textures: zero network cost, generated once at startup. */
 function canvas(w: number, h: number) {
   const c = document.createElement('canvas')
   c.width = w

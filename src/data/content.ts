@@ -2,13 +2,13 @@ export const DESIGN_POINTS = [
   {
     kicker: 'Headband',
     title: 'A suspended arc.',
-    body: 'One continuous band milled from a single billet, 1.8 mm thin, floating over a slow-recovery foam core. Pressure spreads evenly — you stop noticing it.',
+    body: 'One continuous band milled from a single billet, 1.8 mm thin, floating over a slow-recovery foam core. Pressure spreads evenly, so you stop noticing it.',
     spec: [['Band weight', '64 g'], ['Clamping force', '4.2 N']],
   },
   {
     kicker: 'Ear cups',
     title: 'Monocoque shells.',
-    body: 'Each cup is turned from solid metal. No visible screws, no seams — four noise-sensing microphones sit flush within the surface.',
+    body: 'Each cup is turned from solid metal. No visible screws, no seams. Four noise-sensing microphones sit flush within the surface.',
     spec: [['Tolerance', '0.02 mm'], ['ANC mics', '4 per cup']],
   },
   {
@@ -30,7 +30,7 @@ export const COMPONENTS = [
     id: 'driver',
     name: '40 mm beryllium driver',
     body: 'Ultra-rigid dome, N52 neodymium magnet and copper-clad voice coil. Effortless detail from sub-bass to air.',
-    spec: '4 Hz – 40 kHz',
+    spec: '4 Hz to 40 kHz',
   },
   {
     id: 'pcb',
@@ -47,7 +47,7 @@ export const COMPONENTS = [
   {
     id: 'cushion',
     name: 'Acoustic chamber',
-    body: 'A tuned mesh baffle and memory-foam seal form a closed front chamber — the bass is felt, not just heard.',
+    body: 'A tuned mesh baffle and memory-foam seal form a closed front chamber, so the bass is felt, not just heard.',
     spec: '−32 dB passive',
   },
   {
@@ -59,13 +59,13 @@ export const COMPONENTS = [
 ] as const
 
 export const EXPERIENCE_LINES = [
-  { title: 'Silence, engineered.', body: 'Adaptive noise cancellation listens to the world 48,000 times a second — and quietly erases it.' },
+  { title: 'Silence, engineered.', body: 'Adaptive noise cancellation listens to the world 48,000 times a second, and quietly erases it.' },
   { title: 'Sound that surrounds.', body: 'Spatial audio with dynamic head tracking places every instrument exactly where it was recorded.' },
   { title: '60 hours. Unbroken.', body: 'A full week of commutes, flights and late nights on a single charge.' },
 ] as const
 
 export const SPECS: [string, [string, string][]][] = [
-  ['Acoustics', [['Driver', '40 mm beryllium-coated dynamic'], ['Frequency response', '4 Hz – 40 kHz'], ['Impedance', '32 Ω'], ['Codecs', 'LC3, AAC, aptX Lossless']]],
+  ['Acoustics', [['Driver', '40 mm beryllium-coated dynamic'], ['Frequency response', '4 Hz to 40 kHz'], ['Impedance', '32 Ω'], ['Codecs', 'LC3, AAC, aptX Lossless']]],
   ['Noise control', [['Microphones', '12 (8 ANC, 4 voice)'], ['Active cancellation', 'Adaptive, 48 kHz loop'], ['Passive isolation', '−32 dB'], ['Transparency', 'Natural, 3 levels']]],
   ['Power', [['Playback', 'Up to 60 h (ANC on 45 h)'], ['Fast charge', '10 min → 8 h'], ['Port', 'USB-C, lossless audio in']]],
   ['Build', [['Weight', '268 g'], ['Shell', 'Aluminium or grade 5 titanium'], ['Cushions', 'Protein leather, memory foam'], ['Connectivity', 'Bluetooth 5.4, multipoint']]],

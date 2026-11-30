@@ -84,7 +84,7 @@ export function createMaterials(): Materials {
     hinge: create({ metalness: 1 }),
     mic: create({ metalness: 1 }),
 
-    // signature light — unlit look, bright emissive, excluded from tone mapping
+    // signature light: unlit look, bright emissive, excluded from tone mapping
     ring: create({ color: '#111111', emissive: '#ffb68a', emissiveIntensity: 2, roughness: 0.2, toneMapped: false }),
 
     // comfort
@@ -144,7 +144,7 @@ const { damp } = THREE.MathUtils
 
 /**
  * Per-frame update: eases finish changes (~0.6 s) and focus dimming.
- * About twenty materials with a handful of lerps each — negligible cost.
+ * About twenty materials with a handful of lerps each, negligible cost.
  *
  * @param focus  key of FOCUS_GROUPS to highlight, '' for none
  * @param glow   orbit ring intensity, 0 … 1

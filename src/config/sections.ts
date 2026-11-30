@@ -25,5 +25,5 @@ export const SECTIONS = (() => {
 })()
 
 export const TOTAL_VH = SECTION_LIST.reduce((a, s) => a + s.h, 0)
-/** Scrollable distance in vh — also the master timeline duration. */
+/** Scrollable distance in vh, also the master timeline duration. */
 export const SCROLL_VH = TOTAL_VH - 100

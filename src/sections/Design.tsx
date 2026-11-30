@@ -12,7 +12,7 @@ export function Design() {
     <Section id="design" ref={ref} label="Design">
       <div className="design">
         <div className="design__head">
-          <span className="mono">02 — Design</span>
+          <span className="mono">02 · Design</span>
           <div className="steps" aria-hidden>
             {DESIGN_POINTS.map((_, i) => (
               <span key={i} className={`steps__tick ${i <= step ? 'is-on' : ''}`} />

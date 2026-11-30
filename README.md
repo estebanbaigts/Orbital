@@ -1,4 +1,4 @@
-# ORBITAL — Sound Beyond Limits
+# ORBITAL · Sound Beyond Limits
 
 Landing page immersive pour **ORBITAL One**, un casque audio haut de gamme fictif.
 Le casque, modélisé en 3D temps réel, est le personnage principal : il tourne, se

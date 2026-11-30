@@ -23,7 +23,7 @@ export function FinalCTA() {
           <button className="btn btn--primary btn--lg reveal" onClick={() => setSpecsOpen(true)}>
             Discover ORBITAL
           </button>
-          <p className="mono reveal final__legal">© 2026 ORBITAL Audio — a concept product experience.</p>
+          <p className="mono reveal final__legal">© 2026 ORBITAL Audio. A concept product experience.</p>
         </div>
       </div>
     </Section>

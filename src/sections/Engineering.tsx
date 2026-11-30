@@ -15,7 +15,7 @@ export function Engineering() {
     <Section id="engineering" ref={ref} label="Engineering">
       <div className="eng">
         <div className="eng__intro" data-step="0">
-          <p className="mono reveal">03 — Engineering</p>
+          <p className="mono reveal">03 · Engineering</p>
           <h2 className="display reveal">Engineered from<br />the inside out.</h2>
           <p className="lede reveal">312 components. Every one of them has a reason to be there.</p>
         </div>

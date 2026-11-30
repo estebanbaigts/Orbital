@@ -11,7 +11,7 @@ export function Experience() {
   return (
     <Section id="experience" ref={ref} label="Experience">
       <div className="exp">
-        <p className="mono exp__kicker">05 — Experience</p>
+        <p className="mono exp__kicker">05 · Experience</p>
         {EXPERIENCE_LINES.map((l, i) => (
           <div key={l.title} className={`exp__line exp__line--${i}`} data-step={i}>
             <p className="mono reveal">{String(i + 1).padStart(2, '0')}</p>

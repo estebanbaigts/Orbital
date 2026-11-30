@@ -23,7 +23,7 @@ export function Hero() {
   }, [ready])
 
   return (
-    <Section id="hero" ref={ref} label="ORBITAL — introduction">
+    <Section id="hero" ref={ref} label="ORBITAL introduction">
       <DragSurface className="hero">
         <div className="hero__top" data-step="0">
           <p className="mono reveal">Introducing ORBITAL One</p>

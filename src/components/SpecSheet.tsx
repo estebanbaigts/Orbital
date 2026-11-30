@@ -43,7 +43,7 @@ export function SpecSheet() {
     <div className="sheet" ref={root} hidden role="dialog" aria-modal="true" aria-label="ORBITAL technical specifications" onClick={(e) => e.target === e.currentTarget && setOpen(false)}>
       <div className="sheet__panel" data-lenis-prevent>
         <div className="sheet__head sheet__reveal">
-          <span className="mono">ORBITAL One — Technical specifications</span>
+          <span className="mono">ORBITAL One · Technical specifications</span>
           <button ref={closeBtn} className="sheet__close" onClick={() => setOpen(false)} aria-label="Close specifications">
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" strokeWidth="1.4" /></svg>
           </button>
